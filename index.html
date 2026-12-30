@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glow Button UI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="grid">
+      <button type="button" class="btn share" aria-pressed="false" style="--l:77;--r:125;--w:92">
+        <span class="label">Share now</span>
+        <svg class="icon" viewBox="0 0 92 92" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M24 18H13Q5 18 5 26V80Q5 88 13 88H75Q83 88 83 80V54"/><path fill="currentColor" d="M62 2L92 30L62 58V42Q38 40 28 62Q22 66 23 52Q28 19 62 18Z"/></svg>
+      </button>
+      <button type="button" class="btn rate" aria-pressed="false" style="--l:108;--r:105;--w:108">
+        <span class="label">Rate now</span>
+        <svg class="icon" viewBox="0 0 108 108" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M70 30L60 9Q54 1 48 9L35 34L10 38Q1 43 8 51L26 69L21 96Q23 109 35 104L54 93L77 105Q90 108 88 96L84 74"/><path fill="currentColor" d="M33 52L47 41L58 54L100 29Q108 30 102 37L58 80Z"/></svg>
+      </button>
+      <button type="button" class="btn donate" aria-pressed="false" style="--l:113;--r:110;--w:120">
+        <span class="label">Donate</span>
+        <svg class="icon" viewBox="0 0 120 122" aria-hidden="true"><path fill="currentColor" d="M62 68C40 50 23 37 23 21C23-1 51-5 62 12C73-5 101-1 101 21C101 37 84 50 62 68Z"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M4 76H25V116H4ZM25 85Q40 70 58 82H80Q90 90 80 96H54M80 96L101 76Q114 70 117 84L98 109Q91 117 80 117H50Q35 117 25 112"/></svg>
+      </button>
+      <button type="button" class="btn signup" aria-pressed="false" style="--l:105;--r:121;--w:106">
+        <span class="label">Sign up</span>
+        <svg class="icon" viewBox="0 0 106 120" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M22 28V14Q22 4 32 4H92Q102 4 102 14V106Q102 116 92 116H32Q22 116 22 106V94"/><path fill="currentColor" d="M39 31L70 61L39 91V74Q19 72 9 90Q1 94 2 82Q8 47 39 47Z"/></svg>
+      </button>
+      <button type="button" class="btn play" aria-pressed="false" style="--l:113;--r:111;--w:118">
+        <span class="label">Play now</span>
+        <svg class="icon" viewBox="0 0 118 84" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" x="4" y="4" width="110" height="76" rx="20"/><path fill="currentColor" d="M46 24Q46 19 51 22L81 39Q85 42 81 45L51 62Q46 65 46 60Z"/></svg>
+      </button>
+      <button type="button" class="btn read" aria-pressed="false" style="--l:108;--r:102;--w:80">
+        <span class="label">Read more</span>
+        <svg class="icon" viewBox="0 0 80 18" aria-hidden="true"><g fill="currentColor"><circle class="dot" cx="9" cy="9" r="9"/><circle class="dot" cx="40" cy="9" r="9"/><circle class="dot" cx="71" cy="9" r="9"/></g></svg>
+      </button>
+  </main>
+  <p class="status" role="status"></p>
+  <script src="js/script.js"></script>
+</body>
+</html>
